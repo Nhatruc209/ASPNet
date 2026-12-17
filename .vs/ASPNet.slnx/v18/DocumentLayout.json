@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LENOVO\\source\\repos\\ASPNet\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{435173E3-E7AC-47E3-B63A-5EE5C39ED2B2}|ASPNet\\ASPNet.csproj|c:\\users\\lenovo\\source\\repos\\aspnet\\aspnet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{435173E3-E7AC-47E3-B63A-5EE5C39ED2B2}|ASPNet\\ASPNet.csproj|solutionrelative:aspnet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\ASPNet\\ASPNet\\Program.cs",
+              "RelativeDocumentMoniker": "ASPNet\\Program.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\ASPNet\\ASPNet\\Program.cs",
+              "RelativeToolTip": "ASPNet\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:12:23.448Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
